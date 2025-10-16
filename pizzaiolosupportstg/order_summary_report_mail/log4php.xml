@@ -1,0 +1,16 @@
+<configuration xmlns="http://logging.apache.org/log4php/">
+    <appender name="default" class="LoggerAppenderDailyFile">
+        <layout class="LoggerLayoutPattern">
+            <param name="conversionPattern" value="%date{Y-m-d H:i:s,u} [%p] [%server{REMOTE_ADDR}:%server{REMOTE_PORT}] [%request{version}] [%request{action_log}] Message: %msg%n" />
+        </layout>
+        <param name="file" value="/var/www/html/pizzaiolosupportstg/pizzaiolosupportstglog/order_summary_report_mail/file-%s.log" />
+        
+        <param name="datePattern" value="Y-m-d" />
+    </appender>
+ 
+    <root>
+        <level value="TRACE" />
+        <appender_ref ref="default" />
+    </root>
+
+</configuration>

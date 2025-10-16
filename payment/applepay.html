@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apple Pay Integration</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <!-- The Apple Pay Button -->
+    <button id="apple-pay-button" style="display: none">
+      Pay with Apple Pay
+    </button>
+
+    <script>
+      // Check if Apple Pay is supported
+      if (window.ApplePaySession && ApplePaySession.canMakePayments()) {
+        document.getElementById("apple-pay-button").style.display = "block";
+        document
+          .getElementById("apple-pay-button")
+          .addEventListener("click", startApplePay);
+      }
+
+      // Function to start Apple Pay session
+      function startApplePay() {
+        const paymentRequest = {
+          countryCode: "US",
+          currencyCode: "USD",
+          total: {
+            label: "Demo Store",
+            amount: "10.00", // Example amount
+          },
+          supportedNetworks: ["visa", "masterCard", "amex"],
+          merchantCapabilities: ["supports3DS"],
+        };
+
+        const session = new ApplePaySession(3, paymentRequest);
+
+        // When the merchant is validated by Apple
+        session.onvalidatemerchant = function (event) {
+          $.post(
+            "/validate_merchant.php",
+            { validationURL: event.validationURL },
+            function (response) {
+              session.completeMerchantValidation(response);
+            }
+          );
+        };
+
+        // When payment is authorized
+        session.onpaymentauthorized = function (event) {
+          $.post(
+            "/process_payment.php",
+            { paymentData: event.payment.token },
+            function (response) {
+              if (response.success) {
+                session.completePayment(ApplePaySession.STATUS_SUCCESS);
+              } else {
+                session.completePayment(ApplePaySession.STATUS_FAILURE);
+              }
+            }
+          );
+        };
+
+        session.begin();
+      }
+    </script>
+  </body>
+</html>

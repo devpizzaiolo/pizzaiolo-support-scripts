@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "960202406818",
+    "project_id": "pizzaiola-88d5c",
+    "storage_bucket": "pizzaiola-88d5c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960202406818:android:d4aaf7521ea45551a390fb",
+        "android_client_info": {
+          "package_name": "com.pizzaiolo.prod"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "960202406818-mdeqe2uuod7vuddb35ul0i4kek961due.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pizzaiolo.prod",
+            "certificate_hash": "b0515d60421e575256415fd4cd2777fb6f5a4339"
+          }
+        },
+        {
+          "client_id": "960202406818-mngberplnq9ld4g5u1egtblv01rr9i86.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8pC3lXeC9h5e366HUh7qWXVqyMUJucr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "960202406818-794b8n38gichnjk1oa4i4hc5ols702ug.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "960202406818-hsuec8mlc147jbd0oggdc2mnjil9uidu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pizzaiolo.prod"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960202406818:android:1f9aad127f296ccca390fb",
+        "android_client_info": {
+          "package_name": "com.pizzaiolo.srx"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "960202406818-b4kvevjmvnm9sn06sfncsjajoph72p0q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pizzaiolo.srx",
+            "certificate_hash": "b0515d60421e575256415fd4cd2777fb6f5a4339"
+          }
+        },
+        {
+          "client_id": "960202406818-mngberplnq9ld4g5u1egtblv01rr9i86.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8pC3lXeC9h5e366HUh7qWXVqyMUJucr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "960202406818-794b8n38gichnjk1oa4i4hc5ols702ug.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "960202406818-hsuec8mlc147jbd0oggdc2mnjil9uidu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pizzaiolo.prod"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
